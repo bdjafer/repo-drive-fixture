@@ -35,5 +35,3 @@ Paragraph 14 of prerequisites, here so the next section starts below the fold.
 ## Configure
 
 The *Setup, Configure section* link lands here.
-
-Edited after the first sync.
